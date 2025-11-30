@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Cinematic Creator · Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="AI cinematic creator portfolio – short films, 4K images, and concept visuals for games, YouTube and original IP."
+  />
+  <style>
+    :root {
+      --bg: #f7f7f7;
+      --fg: #111;
+      --accent: #222;
+      --accent-soft: #e0e0e0;
+      --card-bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    .wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    header {
+      padding: 2rem 0 1.5rem;
+      border-bottom: 1px solid var(--accent-soft);
+    }
+    .site-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin: 0 0 0.25rem;
+    }
+    .site-subtitle {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    nav {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+    nav a {
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+    }
+
+    main { padding: 1.5rem 0 3rem; }
+
+    section { margin-bottom: 2.5rem; }
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.5rem;
+    }
+    section p {
+      margin-top: 0.2rem;
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    @media (max-width: 768px) {
+      .card-grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card-bg);
+      border-radius: 0.75rem;
+      padding: 0.9rem;
+      border: 1px solid #ddd;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    .card-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+    .card-desc {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 0.5rem;
+    }
+
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 0.6rem;
+      border: 1px solid #ddd;
+      background: #000;
+      margin-bottom: 0.4rem;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+    @media (max-width: 768px) {
+      .image-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .image-grid img {
+      width: 100%;
+      display: block;
+      border-radius: 0.6rem;
+      border: 1px solid #ddd;
+      object-fit: cover;
+      max-height: 220px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      margin-top: 0.2rem;
+    }
+    .tag {
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+      background: #efefef;
+    }
+
+    footer {
+      border-top: 1px solid var(--accent-soft);
+      padding: 1.5rem 0 1rem;
+      font-size: 0.8rem;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- HEADER -->
+    <header>
+      <h1 class="site-title">AI Cinematic Creator · Portfolio</h1>
+      <p class="site-subtitle">
+        Short AI-driven cinematic shots, 4K images and concept visuals for
+        YouTube, games and original IP.
+      </p>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#videos">Cinematic Videos</a>
+        <a href="#images">Image Gallery</a>
+        <a href="#projects">Projects & Worldbuilding</a>
+        <a href="#contact">Contact & Links</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ABOUT -->
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          I create AI-assisted cinematic visuals – short film-style clips and
+          4K images with a strong focus on mood, lighting and storytelling.
+          My work is suitable for YouTube channels, game concepts, web novels
+          and original IP development.
+        </p>
+      </section>
+
+      <!-- VIDEOS -->
+      <section id="videos">
+        <h2>Cinematic Video Samples</h2>
+        <p>
+          A few short examples. All videos are hosted on YouTube and embedded here.
+        </p>
+
+        <div class="card-grid">
+          <!-- Video 1 -->
+          <article class="card">
+            <div class="video-wrapper">
+              <!-- TODO: replace VIDEO_ID with your real YouTube ID -->
+              <iframe
+                src="https://www.youtube.com/embed/VIDEO_ID_1"
+                title="Cinematic Sample 01"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="card-title">Cinematic Sample 01</div>
+            <div class="card-desc">
+              6–12 second cinematic shot focusing on camera movement and
+              color grading.
+            </div>
+            <div class="tag-row">
+              <span class="tag">16:9</span>
+              <span class="tag">1080p</span>
+              <span class="tag">Short Clip</span>
+            </div>
+          </article>
+
+          <!-- Video 2 -->
+          <article class="card">
+            <div class="video-wrapper">
+              <iframe
+                src="https://www.youtube.com/embed/VIDEO_ID_2"
+                title="Vertical Shorts Sample"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="card-title">Vertical Shorts Sample</div>
+            <div class="card-desc">
+              9:16 vertical clip designed for Shorts / Reels / TikTok style
+              platforms.
+            </div>
+            <div class="tag-row">
+              <span class="tag">9:16</span>
+              <span class="tag">Shorts</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- IMAGES -->
+      <section id="images">
+        <h2>Image Gallery</h2>
+        <p>
+          Selected cinematic-style character, environment and story frames.
+        </p>
+
+        <div class="image-grid">
+          <!-- TODO: replace paths with your real image files -->
+          <img src="images/sample01.jpg" alt="Sample 01" />
+          <img src="images/sample02.jpg" alt="Sample 02" />
+          <img src="images/sample03.jpg" alt="Sample 03" />
+          <img src="images/sample04.jpg" alt="Sample 04" />
+          <img src="images/sample05.jpg" alt="Sample 05" />
+          <img src="images/sample06.jpg" alt="Sample 06" />
+        </div>
+      </section>
+
+      <!-- PROJECTS / WORLDBUILDING -->
+      <section id="projects">
+        <h2>Projects & Worldbuilding</h2>
+        <p>
+          Beyond standalone shots, I also work on long-term visual IP such as
+          episodic stories, character arcs and worldbuilding.
+        </p>
+        <div class="card">
+          <div class="card-title">Ongoing Original IP</div>
+          <div class="card-desc">
+            • Cinematic visual development for an original SF / fantasy universe<br />
+            • Key scenes: academy, duels, laboratories, astral dimensions, ruins<br />
+            • Focus on character-driven storytelling and atmosphere
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2>Contact & Links</h2>
+        <p>
+          For commissions or collaboration inquiries, please use the links below.
+        </p>
+        <ul>
+          <li>
+            YouTube Channel:
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+              add your channel link
+            </a>
+          </li>
+          <li>
+            Kmong Profile:
+            <a href="https://kmong.com" target="_blank" rel="noopener noreferrer">
+              add your Kmong link
+            </a>
+          </li>
+          <li>
+            Fiverr Profile:
+            <a href="https://fiverr.com" target="_blank" rel="noopener noreferrer">
+              add your Fiverr profile link
+            </a>
+          </li>
+          <li>
+            X (Twitter) / Instagram:
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer">
+              add your social links
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> AI Cinematic Creator. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
